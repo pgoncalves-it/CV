@@ -1,13 +1,13 @@
 <!DOCTYPE html>
 <html lang="fr">
 <head>
-<!-- version 2026-12-05-a -->
+<!-- version 2026-12-21-a -->
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Patrick Gonçalves Cardoso – Technicien IT confirmé</title>
+<title>Patrick Goncalves Cardoso – Technicien IT confirmé</title>
 <meta name="description" content="Technicien IT confirmé (support N2/N3, systèmes, réseaux, gestion de parc). Découvrez mon parcours, mes compétences et les avis de celles et ceux qui ont travaillé avec moi.">
 <meta property="og:type" content="website">
-<meta property="og:title" content="Patrick Gonçalves Cardoso – Technicien IT confirmé">
+<meta property="og:title" content="Patrick Goncalves Cardoso – Technicien IT confirmé">
 <meta property="og:description" content="Technicien IT confirmé (support N2/N3, systèmes, réseaux, gestion de parc). Découvrez mon parcours, mes compétences et les avis de celles et ceux qui ont travaillé avec moi.">
 <meta property="og:url" content="https://pgoncalves-it.github.io/CV/">
 <meta property="og:image" content="https://pgoncalves-it.github.io/CV/image-linkedin-cv.png">
@@ -56,7 +56,7 @@ body.lock .w{visibility:hidden}
 <div class="w">
 <div class="card hd">
   <div class="dm">Mis en ligne le 23/11/2026</div>
-  <h1>Patrick Gonçalves Cardoso</h1>
+  <h1>Patrick Goncalves Cardoso</h1>
   <p class="sub" style="font-weight:600">Technicien IT confirmé</p>
   <p class="sub">Saint-Maurice-l’Exil (38) · <span id="ct">coordonnées visibles après avoir choisi « Recruteur »</span></p>
   <div class="rate">
@@ -188,7 +188,7 @@ var acc=null,FBCFG=null,ADM=false;
 try{if(location.hash==="#admin-x7k2q9")localStorage.setItem("adm","1");if(location.hash==="#admin-off")localStorage.removeItem("adm");ADM=localStorage.getItem("adm")==="1"}catch(e){}
 function show(id){["s0","s1","s2"].forEach(function(i){$(i).style.display=i===id?"":"none"});$("pt").textContent={s0:"Bienvenue",s1:"Vous êtes ?",s2:"Notez Patrick"}[id];$("side").style.display="none";$("err").style.display="none"}
 function quit(){location.href="https://www.google.fr/"}
-function share(){var u="https://pgoncalves-it.github.io/CV/",t="CV de Patrick Gonçalves Cardoso, technicien IT";if(navigator.share){navigator.share({title:t,url:u}).catch(function(){})}else{try{navigator.clipboard.writeText(u).then(function(){toast("Lien copié : collez-le dans un message.")})}catch(e){location.href="mailto:?subject="+encodeURIComponent(t)+"&body="+encodeURIComponent(u)}}}
+function share(){var u="https://pgoncalves-it.github.io/CV/",t="CV de Patrick Goncalves Cardoso, technicien IT";if(navigator.share){navigator.share({title:t,url:u}).catch(function(){})}else{try{navigator.clipboard.writeText(u).then(function(){toast("Lien copié : collez-le dans un message.")})}catch(e){location.href="mailto:?subject="+encodeURIComponent(t)+"&body="+encodeURIComponent(u)}}}
 function loginGoogle(){if(!FBCFG||!window.firebase){toast("La connexion Google sera bientôt disponible. Continuez sans compte pour l’instant.");return}
  if(!firebase.apps.length)firebase.initializeApp(FBCFG);
  firebase.auth().signInWithPopup(new firebase.auth.GoogleAuthProvider()).then(function(r){acc="google";$("nm").value=r.user.displayName||"";show("s1")}).catch(function(){toast("Connexion annulée.")})}

@@ -21,15 +21,15 @@ f=lambda p,s:ImageFont.truetype(p,s)
 gold=(245,184,74); grey=(70,88,115); white=(255,255,255); soft=(190,205,225); blue=(90,169,240)
 d.rectangle([60,70,70,560],fill=gold)
 d.text((100,70),"MON CV EN LIGNE",font=f(B,28),fill=blue)
-d.text((100,120),"Patrick Gonçalves",font=f(B,66),fill=white)
+d.text((100,120),"Patrick Goncalves",font=f(B,66),fill=white)
 d.text((100,198),"Cardoso",font=f(B,66),fill=white)
 d.text((100,285),"Technicien IT confirmé",font=f(R,36),fill=soft)
 # stars: grey base + gold clipped by average
 sf=f(B,70); x0,y0=100,350
 txt="★★★★★★"
-d.text((x0,y0),txt,font=sf,fill=gold)
+d.text((x0,y0),txt,font=sf,fill=grey)
 l,t,r,b=d.textbbox((x0,y0),txt,font=sf)
-frac=1
+frac=avg/6
 if frac>0:
     layer=Image.new("RGBA",(W,H),(0,0,0,0)); ld=ImageDraw.Draw(layer)
     ld.text((x0,y0),txt,font=sf,fill=gold+(255,))
